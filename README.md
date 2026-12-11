@@ -490,4 +490,12 @@ If you found this repository useful, consider giving it a ⭐ on GitHub.
 | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/adarsh-verma-ai/adarsh-leetcode-log/tree/master/1480-running-sum-of-1d-array) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/adarsh-verma-ai/adarsh-leetcode-log/tree/master/1838-frequency-of-the-most-frequent-element) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/adarsh-verma-ai/adarsh-leetcode-log/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/adarsh-verma-ai/adarsh-leetcode-log/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
