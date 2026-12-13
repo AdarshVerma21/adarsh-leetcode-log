@@ -195,6 +195,7 @@ If you found this repository useful, consider giving it a ⭐ on GitHub.
 | [0027-remove-element](https://github.com/adarsh-verma-ai/adarsh-leetcode-log/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/adarsh-verma-ai/adarsh-leetcode-log/tree/master/0035-search-insert-position) |
 | [0036-valid-sudoku](https://github.com/adarsh-verma-ai/adarsh-leetcode-log/tree/master/0036-valid-sudoku) |
+| [0042-trapping-rain-water](https://github.com/adarsh-verma-ai/adarsh-leetcode-log/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/adarsh-verma-ai/adarsh-leetcode-log/tree/master/0049-group-anagrams) |
 | [0066-plus-one](https://github.com/adarsh-verma-ai/adarsh-leetcode-log/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/adarsh-verma-ai/adarsh-leetcode-log/tree/master/0075-sort-colors) |
@@ -247,6 +248,7 @@ If you found this repository useful, consider giving it a ⭐ on GitHub.
 | [0026-remove-duplicates-from-sorted-array](https://github.com/adarsh-verma-ai/adarsh-leetcode-log/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/adarsh-verma-ai/adarsh-leetcode-log/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/adarsh-verma-ai/adarsh-leetcode-log/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0042-trapping-rain-water](https://github.com/adarsh-verma-ai/adarsh-leetcode-log/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/adarsh-verma-ai/adarsh-leetcode-log/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/adarsh-verma-ai/adarsh-leetcode-log/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/adarsh-verma-ai/adarsh-leetcode-log/tree/master/0125-valid-palindrome) |
@@ -299,6 +301,7 @@ If you found this repository useful, consider giving it a ⭐ on GitHub.
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/adarsh-verma-ai/adarsh-leetcode-log/tree/master/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/adarsh-verma-ai/adarsh-leetcode-log/tree/master/0042-trapping-rain-water) |
 | [0094-binary-tree-inorder-traversal](https://github.com/adarsh-verma-ai/adarsh-leetcode-log/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/adarsh-verma-ai/adarsh-leetcode-log/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/adarsh-verma-ai/adarsh-leetcode-log/tree/master/0145-binary-tree-postorder-traversal) |
@@ -348,6 +351,7 @@ If you found this repository useful, consider giving it a ⭐ on GitHub.
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/adarsh-verma-ai/adarsh-leetcode-log/tree/master/0042-trapping-rain-water) |
 | [0070-climbing-stairs](https://github.com/adarsh-verma-ai/adarsh-leetcode-log/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/adarsh-verma-ai/adarsh-leetcode-log/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0509-fibonacci-number](https://github.com/adarsh-verma-ai/adarsh-leetcode-log/tree/master/0509-fibonacci-number) |
@@ -500,4 +504,8 @@ If you found this repository useful, consider giving it a ⭐ on GitHub.
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/adarsh-verma-ai/adarsh-leetcode-log/tree/master/0075-sort-colors) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/adarsh-verma-ai/adarsh-leetcode-log/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
