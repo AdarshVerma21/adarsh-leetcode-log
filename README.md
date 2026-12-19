@@ -216,6 +216,7 @@ If you found this repository useful, consider giving it a ⭐ on GitHub.
 | [0705-design-hashset](https://github.com/adarsh-verma-ai/adarsh-leetcode-log/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/adarsh-verma-ai/adarsh-leetcode-log/tree/master/0706-design-hashmap) |
 | [0912-sort-an-array](https://github.com/adarsh-verma-ai/adarsh-leetcode-log/tree/master/0912-sort-an-array) |
+| [1004-max-consecutive-ones-iii](https://github.com/adarsh-verma-ai/adarsh-leetcode-log/tree/master/1004-max-consecutive-ones-iii) |
 | [1480-running-sum-of-1d-array](https://github.com/adarsh-verma-ai/adarsh-leetcode-log/tree/master/1480-running-sum-of-1d-array) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/adarsh-verma-ai/adarsh-leetcode-log/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/adarsh-verma-ai/adarsh-leetcode-log/tree/master/1838-frequency-of-the-most-frequent-element) |
@@ -270,6 +271,7 @@ If you found this repository useful, consider giving it a ⭐ on GitHub.
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/adarsh-verma-ai/adarsh-leetcode-log/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0349-intersection-of-two-arrays](https://github.com/adarsh-verma-ai/adarsh-leetcode-log/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/adarsh-verma-ai/adarsh-leetcode-log/tree/master/0350-intersection-of-two-arrays-ii) |
+| [1004-max-consecutive-ones-iii](https://github.com/adarsh-verma-ai/adarsh-leetcode-log/tree/master/1004-max-consecutive-ones-iii) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/adarsh-verma-ai/adarsh-leetcode-log/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Sorting
 |  |
@@ -432,6 +434,7 @@ If you found this repository useful, consider giving it a ⭐ on GitHub.
 | [0219-contains-duplicate-ii](https://github.com/adarsh-verma-ai/adarsh-leetcode-log/tree/master/0219-contains-duplicate-ii) |
 | [0424-longest-repeating-character-replacement](https://github.com/adarsh-verma-ai/adarsh-leetcode-log/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/adarsh-verma-ai/adarsh-leetcode-log/tree/master/0567-permutation-in-string) |
+| [1004-max-consecutive-ones-iii](https://github.com/adarsh-verma-ai/adarsh-leetcode-log/tree/master/1004-max-consecutive-ones-iii) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/adarsh-verma-ai/adarsh-leetcode-log/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/adarsh-verma-ai/adarsh-leetcode-log/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Tree
@@ -498,6 +501,7 @@ If you found this repository useful, consider giving it a ⭐ on GitHub.
 ## Prefix Sum
 |  |
 | ------- |
+| [1004-max-consecutive-ones-iii](https://github.com/adarsh-verma-ai/adarsh-leetcode-log/tree/master/1004-max-consecutive-ones-iii) |
 | [1480-running-sum-of-1d-array](https://github.com/adarsh-verma-ai/adarsh-leetcode-log/tree/master/1480-running-sum-of-1d-array) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/adarsh-verma-ai/adarsh-leetcode-log/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Quicksort
